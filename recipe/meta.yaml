@@ -3,7 +3,7 @@
 
 package:
   name: r-doc2vec
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7fbfa78819a3511397fdb184c466bd536176e3291c1b829168316e49ae3515be
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
